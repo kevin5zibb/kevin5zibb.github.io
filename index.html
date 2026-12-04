@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>chinese老头456平台 | 长者数字生活与兴趣社群平台</title>
+<meta name="description" content="chinese老头456平台是面向中国长者的数字生活与兴趣社群平台，提供健康养生、书法摄影、旅居康养与智能生活课堂等可信内容与服务。">
+<meta name="keywords" content="chinese老头456平台,长者社群,银龄生活,健康养生,书法摄影,旅居康养,智能生活课堂">
+<meta name="theme-color" content="#1f4e5f">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#1f4e5f;
+  --brand-dark:#153a47;
+  --brand-light:#2f7a8c;
+  --accent:#d98324;
+  --accent-soft:#f6e3cd;
+  --ink:#1c2b30;
+  --ink-soft:#46606a;
+  --line:#d6e2e6;
+  --bg:#f3f7f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,58,71,.10);
+  --shadow-hover:0 16px 40px rgba(21,58,71,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.8;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-light);text-decoration:none}
+a:hover{color:var(--accent)}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 5vw}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;color:var(--brand);font-size:1.05rem;white-space:nowrap}
+.brand-mark{
+  width:38px;height:38px;border-radius:50%;flex:0 0 auto;
+  background:conic-gradient(from 210deg,var(--brand),var(--brand-light),var(--accent),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:700;letter-spacing:.5px;
+}
+.main-nav{margin-left:auto}
+.nav-list{display:flex;gap:.2rem;align-items:center}
+.nav-list a{
+  display:block;padding:.45rem .7rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:500;transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--accent-soft);color:var(--brand-dark)}
+.nav-list a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .65rem;color:var(--brand);font-size:1.1rem;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* hero */
+.hero{
+  background:radial-gradient(circle at 12% 18%,rgba(47,122,140,.30),transparent 55%),
+             radial-gradient(circle at 88% 82%,rgba(217,131,36,.22),transparent 52%),
+             linear-gradient(150deg,#153a47,#1f4e5f 58%,#2f7a8c);
+  color:#fff;padding:4.2rem 0 4.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:60%;
+  background:radial-gradient(ellipse at center,rgba(255,255,255,.12),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;position:relative;z-index:2}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.32);
+  padding:.3rem .9rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em;margin-bottom:1.1rem;
+}
+h1{font-size:clamp(1.75rem,4.4vw,2.9rem);line-height:1.32;letter-spacing:.01em;margin-bottom:1rem;font-weight:800}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:rgba(255,255,255,.9);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:2px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn:focus-visible{outline:3px solid #ffd9a8;outline-offset:3px}
+.btn-primary{background:var(--accent);color:#2a1600;box-shadow:0 8px 20px rgba(217,131,36,.38)}
+.btn-primary:hover{background:#f09334;color:#2a1600;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.2)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2rem;margin-top:2.4rem}
+.hero-stats dt{font-size:1.55rem;font-weight:800;color:#ffd9a8}
+.hero-stats dd{font-size:.85rem;color:rgba(255,255,255,.82)}
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.kicker{
+  color:var(--accent);font-weight:700;letter-spacing:.14em;font-size:.78rem;
+  text-transform:uppercase;margin-bottom:.5rem;display:block;
+}
+h2{font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-dark);line-height:1.38;margin-bottom:.8rem;font-weight:800}
+h3{font-size:1.12rem;color:var(--brand);margin-bottom:.5rem;font-weight:700}
+.section-head p{color:var(--ink-soft)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:var(--brand-light)}
+.card .icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),var(--brand-light));color:#fff;
+  font-size:1.15rem;font-weight:700;margin-bottom:1rem;
+}
+.card p{color:var(--ink-soft);font-size:.95rem}
+/* feature / topic list */
+.topic-filter{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1.05rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.topic-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.topic{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.topic:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.topic img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.topic-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.topic-tag{
+  align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand);background:#e4f0f3;padding:.18rem .6rem;border-radius:6px;margin-bottom:.6rem;
+}
+.topic-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.topic-meta{display:flex;align-items:center;justify-content:space-between;margin-top:.9rem;font-size:.82rem;color:#7b8f97}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.24rem .7rem;
+  color:var(--ink-soft);font-size:.82rem;display:inline-flex;gap:.35rem;align-items:center;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.like-btn.liked{background:#fdeee0;border-color:var(--accent);color:#a95e0d;font-weight:700}
+.empty-hint{display:none;padding:1.6rem;border:1.5px dashed var(--line);border-radius:var(--radius);text-align:center;color:var(--ink-soft)}
+/* spotlight */
+.spotlight{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.spotlight-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:2.6rem;align-items:center}
+.spotlight-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.spotlight-figure img{aspect-ratio:5/4;object-fit:cover}
+.quote{
+  border-left:4px solid var(--accent);padding:.4rem 0 .4rem 1.1rem;color:var(--brand-dark);
+  font-size:1.02rem;font-weight:600;margin:1.1rem 0;
+}
+.checklist li{position:relative;padding-left:1.6rem;margin-bottom:.55rem;color:var(--ink-soft);font-size:.95rem}
+.checklist li::before{content:"✓";position:absolute;left:0;color:var(--brand-light);font-weight:800}
+/* service steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  position:relative;transition:border-color .2s,transform .2s;
+}
+.step:hover{border-color:var(--brand-light);transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.4rem;width:34px;height:34px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.95rem;
+  box-shadow:0 6px 14px rgba(31,78,95,.35);
+}
+.step h3{margin-top:.9rem}
+.step p{font-size:.9rem;color:var(--ink-soft)}
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--brand-dark);display:flex;gap:1rem;align-items:center;justify-content:space-between;
+}
+.faq-q:hover{background:#f0f7f9}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .sign{flex:0 0 auto;font-size:1.3rem;color:var(--accent);transition:transform .25s;line-height:1}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.15rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{max-height:320px}
+/* cta */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand-light));
+  color:#fff;border-radius:22px;padding:2.6rem 6%;text-align:center;box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.88);max-width:38rem;margin:0 auto 1.6rem}
+.cta-band .btn-primary{color:#2a1600}
+/* footer */
+.site-footer{background:#122e38;color:#c3d6dc;padding:3rem 0 1.6rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.site-footer a{color:#c3d6dc;font-size:.9rem}
+.site-footer a:hover{color:#ffd9a8}
+.site-footer li{margin-bottom:.5rem}
+.footer-brand p{font-size:.9rem;color:#9db8c1;max-width:22rem;margin-top:.7rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8ba7b0;
+}
+/* tool buttons */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--accent);color:#2a1600;font-size:1.2rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(217,131,36,.45);display:grid;place-items:center;
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:all .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(10,28,34,.62);display:none;
+  place-items:center;padding:5vw;z-index:90;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);position:relative;animation:pop .25s ease;
+}
+@keyframes pop{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+.modal-box h3{margin-bottom:.6rem}
+.modal-box p{font-size:.93rem;color:var(--ink-soft);margin-bottom:1rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:none;background:#f0f4f5;color:var(--brand);
+  width:34px;height:34px;border-radius:50%;font-size:1.1rem;line-height:1;
+}
+.modal-close:hover{background:var(--accent-soft)}
+.modal-box label{display:block;font-size:.88rem;font-weight:600;color:var(--brand);margin:.7rem 0 .3rem}
+.modal-box input,.modal-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-size:.94rem;font-family:inherit;background:#fbfdfd;
+}
+.modal-box input:focus,.modal-box textarea:focus{outline:2px solid var(--brand-light);outline-offset:1px;border-color:var(--brand-light)}
+.modal-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.modal-actions .btn{padding:.6rem 1.2rem;font-size:.92rem}
+.btn-solid{background:var(--brand);color:#fff}
+.btn-solid:hover{background:var(--brand-dark);color:#fff}
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid,.spotlight-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3,.topic-list{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero{padding:3.2rem 0 3.6rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(21,58,71,.12);display:none;padding:.6rem 5vw 1rem;
+  }
+  .main-nav.open{display:block}
+  .nav-list{flex-direction:column;align-items:stretch;gap:.15rem}
+  .nav-list a{padding:.7rem .8rem;border-radius:10px}
+  .grid-2,.grid-3,.topic-list,.steps{grid-template-columns:1fr}
+  .hero-stats{gap:1.4rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  section{padding:2.8rem 0}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="chinese老头456平台首页">
+      <span class="brand-mark" aria-hidden="true">456</span>
+      <span>chinese老头456平台</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#about">平台简介</a></li>
+        <li><a href="#topics">兴趣内容</a></li>
+        <li><a href="#spotlight">银龄人物</a></li>
+        <li><a href="#service">服务流程</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">参与方式</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">为长者而设的数字生活社区</span>
+        <h1 id="hero-title">chinese老头456平台</h1>
+        <p class="lead">chinese老头456平台专注于中国长者的数字生活与兴趣社交，让健康养生、书法摄影、旅居康养与智能生活课堂在同一处被看见。平台以可信内容为底色，以温和节奏陪伴每一位银龄朋友，把晚年过成一段从容而有趣的旅程。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">了解参与方式</a>
+          <a class="btn btn-ghost" href="#topics">浏览兴趣内容</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>28万+</dt><dd>注册银龄用户</dd></div>
+          <div><dt>160+</dt><dd>城市兴趣小组</dd></div>
+          <div><dt>1200篇</dt><dd>精选养生读物</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1509460913899-515f1df34fea?auto=format&fit=crop&w=900&q=70" alt="几位中国长者公园里练习太极与聊天休闲" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">About the platform</span>
+        <h2 id="about-title">一个懂慢节奏的长者数字平台</h2>
+        <p>chinese老头456平台坚持“内容可信、操作简单、交流温和”三条原则，为五十岁以上的朋友提供阅读、学习、结伴与分享的空间，让智能手机不再只是通讯工具，而成为连接兴趣与友邻的桥梁。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">读</div>
+          <h3>可信内容精选</h3>
+          <p>健康养生、饮食调理、慢病管理等栏目均由编辑团队逐篇核对来源，避免夸大表述，帮助长者在信息洪流中快速找到可靠的科普文字。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">学</div>
+          <h3>智能生活课堂</h3>
+          <p>从扫码乘车、线上挂号到短视频剪辑，课程按步骤拆解，字号放大、语速放缓，让长者每次只学一小步，学得会也用得上。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">聚</div>
+          <h3>同城兴趣结伴</h3>
+          <p>书法、合唱、摄影、太极与旅居小组覆盖一百六十余座城市，线下活动信息公开透明，报名后由小组长电话确认，安心参与。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topics-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Interest library</span>
+        <h2 id="topics-title">银龄兴趣内容库</h2>
+        <p>按兴趣标签浏览内容，点击标签即可筛选。每条内容都由平台编辑或资深长者作者撰写，聚焦真实可实践的生活经验。</p>
+      </div>
+      <div class="topic-filter" id="topicFilter" role="group" aria-label="兴趣标签筛选">
+        <button class="chip active" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="养生" aria-pressed="false">健康养生</button>
+        <button class="chip" data-tag="书法" aria-pressed="false">书法</button>
+        <button class="chip" data-tag="摄影" aria-pressed="false">摄影</button>
+        <button class="chip" data-tag="旅居" aria-pressed="false">旅居康养</button>
+        <button class="chip" data-tag="智能" aria-pressed="false">智能生活</button>
+      </div>
+      <div class="topic-list" id="topicList">
+        <article class="topic" data-tag="养生">
+          <img src="https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&w=700&q=70" alt="长者在阳台整理日常养生食材与茶饮" width="700" height="438" loading="lazy">
+          <div class="topic-body">
+            <span class="topic-tag">健康养生</span>
+            <h3>春季饮食的四个温和原则</h3>
+            <p>从三餐节奏到饮水习惯，梳理适合中老年体质的清淡搭配思路，不追求速效，只讲能长期坚持的小调整。</p>
+            <div class="topic-meta">
+              <span>2026-11-28</span>
+              <button class="like-btn" data-count="128" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">128</span> 赞</button>
+            </div>
+          </div>
+        </article>
+        <article class="topic" data-tag="书法">
+          <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=70" alt="书桌上铺开的毛笔字帖与长者的书法练习" width="700" height="438" loading="lazy">
+          <div class="topic-body">
+            <span class="topic-tag">书法</span>
+            <h3>从楷书起笔：每天二十分钟的练习法</h3>
+            <p>面向零基础长者的书法入门建议，讲清坐姿、握笔与临帖顺序，把练习拆成可完成的小目标。</p>
+            <div class="topic-meta">
+              <span>2026-11-21</span>
+              <button class="like-btn" data-count="96" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">96</span> 赞</button>
+            </div>
+          </div>
+        </article>
+        <article class="topic" data-tag="摄影">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=700&q=70" alt="长者手持相机在公园拍摄花木与晨光" width="700" height="438" loading="lazy">
+          <div class="topic-body">
+            <span class="topic-tag">摄影</span>
+            <h3>手机拍花的三组构图，简单好记</h3>
+            <p>用三分法、留白与高低视角记录身边的四季，附上练习清单，方便在社区公园里随手实践。</p>
+            <div class="topic-meta">
+              <span>2026-11-15</span>
+              <button class="like-btn" data-count="173" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">173</span> 赞</button>
+            </div>
+          </div>
+        </article>
+        <article class="topic" data-tag="旅居">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=700&q=70" alt="山谷湖畔安静旅居地的木屋与开阔水面" width="700" height="438" loading="lazy">
+          <div class="topic-body">
+            <span class="topic-tag">旅居康养</span>
+            <h3>慢旅行住宿选择：先看这五项细节</h3>
+            <p>楼层、无障碍通道、就近医疗点与餐食口味，都是长者旅居前值得逐条确认的细节，文中给出核对表。</p>
+            <div class="topic-meta">
+              <span>2026-11-09</span>
+              <button class="like-btn" data-count="142" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">142</span> 赞</button>
+            </div>
+          </div>
+        </article>
+        <article class="topic" data-tag="智能">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="长者围坐学习使用智能手机完成线上挂号" width="700" height="438" loading="lazy">
+          <div class="topic-body">
+            <span class="topic-tag">智能生活</span>
+            <h3>线上挂号全流程，七步走完不求人</h3>
+            <p>从绑定就诊卡到查看排队号，用放大截图逐屏讲解，并提醒识破陌生链接与转账话术。</p>
+            <div class="topic-meta">
+              <span>2026-11-03</span>
+              <button class="like-btn" data-count="205" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">205</span> 赞</button>
+            </div>
+          </div>
+        </article>
+        <article class="topic" data-tag="养生">
+          <img src="https://images.unsplash.com/photo-1447452001602-7090c7ab2db3?auto=format&fit=crop&w=700&q=70" alt="清晨庭院中长者舒展身体进行舒缓拉伸" width="700" height="438" loading="lazy">
+          <div class="topic-body">
+            <span class="topic-tag">健康养生</span>
+            <h3>晨起十分钟拉伸，关节更舒展</h3>
+            <p>动作幅度与呼吸配合都有讲究，跟着图示缓慢完成，强度以微微发热为宜，适合大多数行动自如的长者。</p>
+            <div class="topic-meta">
+              <span>2026-10-26</span>
+              <button class="like-btn" data-count="118" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">118</span> 赞</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">该标签下暂时没有内容，试试其他兴趣方向。</p>
+    </div>
+  </section>
+
+  <section id="spotlight" class="spotlight" aria-labelledby="spotlight-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Silver voices</span>
+        <h2 id="spotlight-title">银龄人物：把兴趣活成日常</h2>
+      </div>
+      <div class="spotlight-grid">
+        <figure class="spotlight-figure">
+          <img src="https://images.unsplash.com/photo-1447005497901-b3e9ee359928?auto=format&fit=crop&w=800&q=70" alt="退休长者在书房整理多年积累的书法手稿" width="800" height="640" loading="lazy">
+        </figure>
+        <div>
+          <h3>周老师：六十八岁重新拿起毛笔</h3>
+          <p class="quote">“写字的时候人会安静下来，一页字帖写完，一个上午就过去了。”</p>
+          <p>周老师退休前是中学语文教师，六十八岁那年在chinese老头456平台的书法小组里重新开始临帖。他习惯每周三上传一张练习照，附上简短心得。三个月后，同城的十多位长者组成了线下笔会，在社区活动室轮流做东。</p>
+          <ul class="checklist">
+            <li>每周固定两次集体临帖，互相点评但不比较名次</li>
+            <li>平台提供字帖扫描件与放大版笔画演示，方便对照</li>
+            <li>小组活动设安全联络人，出门结伴、按时报平安</li>
+          </ul>
+          <a class="btn btn-primary" href="#join" style="margin-top:1rem">加入同城小组</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="service" aria-labelledby="service-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">How it works</span>
+        <h2 id="service-title">四步参与，从陌生到熟悉</h2>
+        <p>平台把参与门槛降到最低，从注册到线下活动，每一步都有清晰的引导与人工协助。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>填写基础资料</h3>
+          <p>只需昵称、所在城市与兴趣方向，手机号仅用于活动确认，不对外展示。</p>
+        </div>
+        <div class="step">
+          <h3>选择兴趣标签</h3>
+          <p>养生、书法、摄影、旅居、智能课堂，可多选，系统据此推荐内容与小组。</p>
+        </div>
+        <div class="step">
+          <h3>加入同城小组</h3>
+          <p>小组长会电话联系新成员，介绍近期活动安排与集合方式，确认后再报名。</p>
+        </div>
+        <div class="step">
+          <h3>线下见面交流</h3>
+          <p>活动坚持就近、结伴、可退出的原则，参与者可随时向平台反馈体验。</p>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:2rem">
+        <article class="card">
+          <h3>陪伴式客服</h3>
+          <p>工作日上午九点到晚上八点，客服可接听电话并用方言沟通，帮助完成注册、报名与课程回看，不收取任何费用。</p>
+        </article>
+        <article class="card">
+          <h3>内容安全把关</h3>
+          <p>平台对养生类内容实行来源标注与定期复核，对可疑的推销、转账与陌生链接统一拦截提示，并开放举报入口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于注册、参与活动与内容使用的常见疑问，点击问题展开查看回答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">注册chinese老头456平台需要付费吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>注册与浏览内容完全免费，智能生活课堂的基础课程同样不收取费用。部分线下旅居活动会公示成本明细，是否参加由个人自主决定，平台不会进行诱导消费。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">不会使用智能手机也能参与吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。平台支持电话报名与线下服务点登记，同城小组也会安排志愿者协助操作。基础课程从放大字体、连接无线网络讲起，按小步骤推进。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">同城兴趣小组的活动频率如何？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数小组保持每月两到三次活动，书法与合唱类较为固定，摄影小组会随季节安排外拍。活动时间与地点提前一周在小组内公布，方便安排生活。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">平台上的养生内容可信吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>养生栏目采取来源标注与定期复核机制，优先选用公开科普资料，并邀请有资质的内容顾问审读。平台不提供诊断建议，涉及用药与治疗的问题，请以就诊医生意见为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何反馈问题或举报不当内容？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每篇内容下方设有反馈入口，也可拨打客服电话说明情况。工作人员会在一个工作日内回复处理进度，涉及资金安全的线索将优先跟进。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="join-title">和同城长者一起，把兴趣坚持下去</h2>
+        <p>留下您所在的城市与兴趣方向，我们会在两个工作日内与您联系，介绍附近的兴趣小组与最近的课程安排。</p>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap;justify-content:center">
+          <button class="btn btn-primary" id="openJoin">填写参与意向</button>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+          <button class="btn btn-ghost" id="reportBtn">问题反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>chinese老头456平台</h3>
+        <p>面向中国长者的数字生活与兴趣社群平台，以可信内容与温和陪伴，支持银龄朋友持续学习、结伴出行、记录生活。</p>
+      </div>
+      <div>
+        <h3>浏览</h3>
+        <ul>
+          <li><a href="#about">平台简介</a></li>
+          <li><a href="#topics">兴趣内容库</a></li>
+          <li><a href="#spotlight">银龄人物</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与</h3>
+        <ul>
+          <li><a href="#service">服务流程</a></li>
+          <li><a href="#join">参与意向登记</a></li>
+          <li><a href="#topics">同城小组招募</a></li>
+          <li><a href="#join">内容投稿入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>客服时间：9:00–20:00</li>
+          <li>服务热线：400-000-0456</li>
+          <li>邮箱：hello@laotou456.example</li>
+          <li>办公地址：杭州市西湖区文一西路</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 chinese老头456平台 · 银龄生活内容服务</span>
+      <span>内容仅供参考，健康问题请咨询专业医生</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="closeJoin" aria-label="关闭窗口">✕</button>
+    <h3 id="joinModalTitle">参与意向登记</h3>
+    <p>填写基本信息即可，我们会在两个工作日内电话联系，介绍附近的兴趣小组与课程安排。</p>
+    <form id="joinForm">
+      <label for="nickname">称呼</label>
+      <input id="nickname" name="nickname" type="text" placeholder="如：周老师" required>
+      <label for="city">所在城市</label>
+      <input id="city" name="city" type="text" placeholder="如：杭州" required>
+      <label for="interest">感兴趣的方向</label>
+      <input id="interest" name="interest" type="text" placeholder="如：书法、摄影、旅居康养">
+      <div class="modal-actions">
+        <button type="submit" class="btn btn-solid">提交意向</button>
+        <button type="button" class="btn btn-ghost" id="cancelJoin" style="color:var(--brand);border-color:var(--line)">稍后再说</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="closeReport" aria-label="关闭窗口">✕</button>
+    <h3 id="reportModalTitle">问题反馈</h3>
+    <p>如遇到内容错误、诈骗线索或活动纠纷，请简要描述，我们会尽快跟进处理。</p>
+    <form id="reportForm">
+      <label for="reportText">问题描述</label>
+      <textarea id="reportText" name="reportText" rows="4" placeholder="请描述遇到的问题..." required></textarea>
+      <div class="modal-actions">
+        <button type="submit" class="btn btn-solid">提交反馈</button>
+        <button type="button" class="btn btn-ghost" id="cancelReport" style="color:var(--brand);border-color:var(--line)">取消</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"chinese老头456平台",
+  "url":"https://www.example.com/",
+  "description":"面向中国长者的数字生活与兴趣社群平台，提供健康养生、书法摄影、旅居康养与智能生活课堂等可信内容与服务。",
+  "foundingDate":"2019",
+  "areaServed":"CN",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "telephone":"+86-400-000-0456",
+    "contactType":"customer service",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"chinese老头456平台",
+  "url":"https://www.example.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2600);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 兴趣标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#topicFilter .chip'));
+  var topics = Array.prototype.slice.call(document.querySelectorAll('#topicList .topic'));
+  var emptyHint = document.getElementById('emptyHint');
+  function applyFilter(tag){
+    var visible = 0;
+    topics.forEach(function(item){
+      var match = (tag === 'all') || item.getAttribute('data-tag') === tag;
+      item.style.display = match ? 'flex' : 'none';
+      if(match) visible++;
+    });
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.getAttribute('data-tag'));
+    });
+  });
+
+  /* 点赞状态与数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var current = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? current + 1 : Math.max(current - 1, 0);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var icon = btn.querySelector('span[aria-hidden]');
+      icon.textContent = liked ? '♥' : '♡';
+      toast(liked ? '已标记为喜欢' : '已取消喜欢');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(f){
+        f.classList.remove('open');
+        f.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，可分享给老友'); }, function(){ toast('复制失败，请手动复制地址栏'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); toast('链接已复制，可分享给老友'); }
+      catch(e){ toast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 弹窗通用 */
+  function openModal(m){ m.classList.add('open'); }
+  function closeModal(m){ m.classList.remove('open'); }
+  var joinModal = document.getElementById('joinModal');
+  var reportModal = document.getElementById('reportModal');
+  document.getElementById('openJoin').addEventListener('click', function(){ openModal(joinModal); var n = document.getElementById('nickname'); if(n) n.focus(); });
+  document.getElementById('closeJoin').addEventListener('click', function(){ closeModal(joinModal); });
+  document.getElementById('cancelJoin').addEventListener('click', function(){ closeModal(joinModal); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal(reportModal); var r = document.getElementById('reportText'); if(r) r.focus(); });
+  document.getElementById('closeReport').addEventListener('click', function(){ closeModal(reportModal); });
+  document.getElementById('cancelReport').addEventListener('click', function(){ closeModal(reportModal); });
+  [joinModal, reportModal].forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModal(m); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ closeModal(joinModal); closeModal(reportModal); }
+  });
+
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var city = document.getElementById('city').value.trim();
+    closeModal(joinModal);
+    this.reset();
+    toast(city ? ('已收到' + city + '的参与意向，我们将尽快联系您') : '意向已提交，我们将尽快联系您');
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(reportModal);
+    this.reset();
+    toast('反馈已提交，工作人员将在一个工作日内处理');
+  });
+
+  /* 导航滚动高亮 */
+  var sections = ['about','topics','spotlight','service','faq','join'].map(function(id){ return document.getElementById(id); });
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
